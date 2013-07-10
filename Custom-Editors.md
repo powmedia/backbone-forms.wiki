@@ -5,3 +5,4 @@ A list of custom editors contributed by the community. Add your own with links t
 * KeyValueObject (List): https://gist.github.com/4276591 (and https://gist.github.com/4283558 for primary CSS). Example can be found here : http://jsfiddle.net/getmax0/7cJAp/6/ (now incompatible with either the latest version of Backbone or Backbone.Forms. reconstructed setup similar to that on post date http://jsfiddle.net/6NfjT/2/). The purpose of this editor is to make it possible to edit keys and values of an object. The object would be displayed as a list.
 * Generate [bootstrap's group of checkbox style buttons](http://twitter.github.com/bootstrap/javascript.html#buttons): https://gist.github.com/Integral/5152196
 * Bootstrap DatePicker: https://gist.github.com/kdimatteo/5707938
+* Filepicker: https://gist.github.com/philfreo/3877309

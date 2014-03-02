@@ -7,3 +7,4 @@ A list of custom editors contributed by the community. Add your own with links t
 * Generate [bootstrap's group of checkbox style buttons](http://twitter.github.com/bootstrap/javascript.html#buttons): https://gist.github.com/Integral/5152196
 * Bootstrap DatePicker: https://gist.github.com/kdimatteo/5707938
 * Filepicker: https://gist.github.com/philfreo/3877309
+* Select2 editor that extends Select editor: https://gist.github.com/jbugwadia/9303389

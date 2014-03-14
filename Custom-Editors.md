@@ -8,3 +8,4 @@ A list of custom editors contributed by the community. Add your own with links t
 * Bootstrap DatePicker: https://gist.github.com/kdimatteo/5707938
 * Filepicker: https://gist.github.com/philfreo/3877309
 * Select2 editor that extends Select editor: https://gist.github.com/jbugwadia/9303389
+* In browser image toDataUrl editor https://github.com/Novashore/Novashore.ImageEditor

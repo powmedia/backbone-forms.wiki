@@ -6,6 +6,7 @@ A list of custom editors contributed by the community. Add your own with links t
 * Filepicker: https://gist.github.com/philfreo/3877309
 * Select2 editor that extends Select editor: https://gist.github.com/jbugwadia/9303389
 * In browser image toDataUrl editor https://github.com/Novashore/Novashore.ImageEditor
+* Sortable List (uses [Sortable](https://github.com/RubaXa/Sortable)) https://gist.github.com/tamagokun/95e76ee50f59a97696ce
 
 
 Based on old versions of Backbone.Form:

@@ -7,6 +7,7 @@ A list of custom editors contributed by the community. Add your own with links t
 * Select2 editor that extends Select editor: https://gist.github.com/jbugwadia/9303389
 * In browser image toDataUrl editor https://github.com/Novashore/Novashore.ImageEditor
 * Sortable List (uses [Sortable](https://github.com/RubaXa/Sortable)) https://gist.github.com/tamagokun/95e76ee50f59a97696ce
+* Pillbox Editor : https://github.com/amiceli/backbone-forms-pillbox-editor
 
 
 Based on old versions of Backbone.Form:
